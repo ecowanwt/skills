@@ -58,6 +58,6 @@ done
 - 涉及架构调整、核心规则修改、新增自动化或重大方案选型时，动工前先用 first-principles 技能输出决策卡，跟我对齐后再做；查资料和可以随时撤回的小改直接做。
 ```
 
-## 来源
+## 来源与协议
 
-`agent-cast` 是[数字生命卡兹克](https://github.com/KKKKhazix/khazix-skills)的开源作品，按 MIT 协议收录，版本和改动见 [SOURCE.md](agent-cast/SOURCE.md)。其余三个是自己整理的。
+`agent-cast` 是[数字生命卡兹克](https://github.com/KKKKhazix/khazix-skills)的开源作品，按 MIT 协议收录，版本和改动见 [SOURCE.md](agent-cast/SOURCE.md)。其余三个是自己整理的，按 [MIT 协议](LICENSE) 开源：可以随便用、改、转发，保留版权声明就行。
