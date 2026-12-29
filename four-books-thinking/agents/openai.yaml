@@ -1,0 +1,7 @@
+interface:
+  display_name: "四书思考"
+  short_description: "日常工作四书思维搭档：共创理思路、做取舍推协作、改表达写汇报、查原因做图表，带轻量思路提示。"
+  default_prompt: "用 $four-books-thinking 帮我理清这件事的思路，先帮我拆出骨架和盲区，再一起落地："
+
+policy:
+  allow_implicit_invocation: true
